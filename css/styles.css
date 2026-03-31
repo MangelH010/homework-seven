@@ -1,0 +1,874 @@
+.promo-image-box {
+  width: 236px;
+  height: 304px;
+  background-color: lightgray;
+}
+
+.pageContent {
+  width: 1280px;
+  min-height: 1300px;
+  margin: 0 auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-bottom: 16px;
+}
+
+.navAltColor {
+  color: #000000;
+}
+
+footer {
+  height: 100px;
+  width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+footer .footerBox {
+  height: 100%;
+  width: 33.33%;
+  background-color: #79ADDC;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 0 auto;
+}
+footer .footerBox p {
+  font-size: 12px;
+  color: #FFFFFF;
+  padding-top: 20px;
+}
+footer .footerBox .footerImage {
+  height: 38px;
+  width: 92px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+nav {
+  width: 980px;
+  height: 92px;
+  position: relative;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  border-bottom: 2px solid black;
+}
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  width: 87px;
+  color: #000000;
+  border: 2px solid black;
+}
+nav .menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 63%;
+}
+nav .menu a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 15px;
+  padding-right: 15px;
+  border-right: 2px solid #79ADDC;
+}
+
+.home .hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../images/hero.jpg");
+  width: 1280px;
+  height: 500px;
+  margin: 0 auto;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.home .hero .callout h1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 100px 0 26px 0;
+  font-size: 60px;
+}
+.home .hero .callout p {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 100px;
+  margin: 20px 70px;
+  padding-bottom: 80px;
+  font-size: 20px;
+}
+.home .hero .callout .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  padding: 20px 60.62px;
+  margin: 500px;
+}
+.home .home-content {
+  max-width: 818px;
+  margin: -43px auto 0 auto;
+  min-height: 200px;
+}
+.home .home-content .promos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.home .home-content .promos .promo-image-box {
+  width: 236px;
+  height: 304px;
+  background-color: lightgray;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.home .home-content .promos .promo-image-box h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 30px 0px 20px 0;
+}
+.home .home-content .promos .promo-image-box p {
+  color: white;
+  font-size: 30px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 0 40px 0;
+}
+.home .home-content .promos .promo-image-box .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 30px 60px;
+  padding: 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.home .home-content .booking-form-holder {
+  margin-top: 30px;
+}
+.home .home-content .booking-form-holder .two-column-text-input {
+  position: relative;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.home .home-content .booking-form-holder .two-column-text-input .cal-icon {
+  position: absolute;
+  font-size: 24px;
+  top: 16px;
+  left: 95%;
+}
+.home .home-content .booking-form-holder .two-column-text-input input {
+  width: 48%;
+  height: 58px;
+  padding: 0 16px;
+  border-color: #79ADDC;
+}
+.home .home-content .booking-form-holder .two-column-text-input .label {
+  display: flex;
+  align-items: center;
+}
+.home .home-content .booking-form-holder .two-column-text-input .boxAdjust input {
+  width: 707px;
+  height: 58px;
+  padding: 0 16px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .miniBox input {
+  width: 103px;
+  height: 58px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .bigBox input {
+  width: 818px;
+  height: 231px;
+}
+.home .home-content .booking-form-holder .two-column-text-input .bigBox .btn {
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 37px 0 100px 0;
+  padding: 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.tourOne {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-01.jpg ");
+}
+
+.tourTwo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-02.jpg");
+}
+
+.tourThree {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-03.jpg");
+}
+
+.tourFour {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-04.jpg");
+}
+
+.tourFive {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-05.jpg");
+}
+
+.tourSix {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-06.jpg");
+}
+
+.tourSeven {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-07.jpg");
+}
+
+.tourEight {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-08.jpg");
+}
+
+.tourNine {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/tour/tour-09.jpg");
+}
+
+.logo {
+  background-image: url("../images/logo/logo-white.png");
+}
+
+.clientOne {
+  background-image: url("../images/about-client-01.jpg");
+}
+
+.clientTwo {
+  background-image: url("../images/about-client-02.jpg");
+}
+
+.toursBannerImage {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tours-header.jpg");
+}
+
+.promoOne {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-01.jpg");
+}
+
+.promoTwo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-02.jpg");
+}
+
+.promoThree {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-03.jpg");
+}
+
+.promoFour {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-04.jpg");
+}
+
+.promoFive {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-05.jpg");
+}
+
+.promoSix {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-06.jpg");
+}
+
+.promoSeven {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-07.jpg");
+}
+
+.promoEight {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-08.jpg");
+}
+
+.promoNine {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../images/tour/tour-09.jpg");
+}
+
+.israelOne {
+  background-image: url("../images/tour/tour-israel/israel-tour-01.jpg");
+}
+
+.israelTwo {
+  background-image: url("../images/tour/tour-israel/israel-tour-02.jpg");
+}
+
+.israelThree {
+  background-image: url("../images/tour/tour-israel/israel-tour-03.jpg");
+}
+
+.USAOne {
+  background-image: url("../images/tour/tour-usa/usa-tour-01.jpg");
+}
+
+.USATwo {
+  background-image: url("../images/tour/tour-usa/usa-tour-02.jpg");
+}
+
+.USAThree {
+  background-image: url("../images/tour/tour-usa/usa-tour-03.jpg");
+}
+
+.australiaOne {
+  background-image: url("../images/tour/tour-aus/aus-tour-01.jpg");
+}
+
+.australiaTwo {
+  background-image: url("../images/tour/tour-aus/aus-tour-02.jpg");
+}
+
+.australiaThree {
+  background-image: url("../images/tour/tour-aus/aus-tour-03.jpg");
+}
+
+.newOne {
+  background-image: url("../images/tour/tour-nz/nz-tour-01.jpg");
+}
+
+.newTwo {
+  background-image: url("../images/tour/tour-nz/nz-tour-02.jpg");
+}
+
+.newThree {
+  background-image: url("../images/tour/tour-nz/nz-tour-03.jpg");
+}
+
+.franceOne {
+  background-image: url("../images/tour/tour-france/france-tour-01.jpg");
+}
+
+.franceTwo {
+  background-image: url("../images/tour/tour-france/france-tour-02.jpg");
+}
+
+.franceThree {
+  background-image: url("../images/tour/tour-france/france-tour-03.jpg");
+}
+
+.egyptOne {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-01.jpg");
+}
+
+.egyptTwo {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-02.jpg");
+}
+
+.egyptThree {
+  background-image: url("../images/tour/tour-egypt/egypt-tour-03.jpg");
+}
+
+.japanOne {
+  background-image: url("../images/tour/tour-japan/japan-tour-01.jpg");
+}
+
+.japanTwo {
+  background-image: url("../images/tour/tour-japan/japan-tour-02.jpg");
+}
+
+.japanThree {
+  background-image: url("../images/tour/tour-japan/japan-tour-03.jpg");
+}
+
+.canadaOne {
+  background-image: url("../images/tour/tour-canada/canada-tour-01.jpg");
+}
+
+.canadaTwo {
+  background-image: url("../images/tour/tour-canada/canada-tour-02.jpg");
+}
+
+.canadaThree {
+  background-image: url("../images/tour/tour-canada/canada-tour-03.jpg");
+}
+
+.uaeOne {
+  background-image: url("../images/tour/tour-uae/uae-tour-01.jpg");
+}
+
+.uaeTwo {
+  background-image: url("../images/tour/tour-uae/uae-tour-02.jpg");
+}
+
+.uaeThree {
+  background-image: url("../images/tour/tour-uae/uae-tour-03.jpg");
+}
+
+.offerOne {
+  background-image: url("../images/special-offer-01.jpg");
+}
+
+.offerTwo {
+  background-image: url("../images/special-offer-02.jpg");
+}
+
+.blogImage {
+  background-image: url("../images/blog.jpg");
+}
+
+.map {
+  background-image: url("../images/map.png");
+}
+
+.about .aboutSection {
+  padding-top: 101px;
+  padding-bottom: 101px;
+}
+.about .aboutSection h1 {
+  font-size: 60px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.about .aboutSection p {
+  font-size: 16px;
+}
+.about .clientHeader h1 {
+  font-size: 40px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.about .aboutContent {
+  max-width: 818px;
+  margin: 92px auto 0 auto;
+  min-height: 200px;
+}
+.about .aboutContent .clientsQuote {
+  min-height: 150px;
+  width: 670px;
+  display: flex;
+  justify-content: space-between;
+}
+.about .aboutContent .clientsQuote:last-child {
+  padding-bottom: 142px;
+}
+.about .aboutContent .clientsQuote .clientImage {
+  margin-bottom: 37px;
+  height: 150px;
+  width: 260px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.about .aboutContent .clientsQuote .clientInfo {
+  width: 385px;
+  height: 100%;
+  position: relative;
+}
+.about .aboutContent .clientsQuote .clientInfo .clientText {
+  margin-bottom: 50px;
+}
+.about .aboutContent .clientsQuote .clientInfo .clientName {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: #79ADDC;
+  font-size: 20px;
+}
+
+.toursBanner {
+  min-height: 200px;
+  width: 76%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 50px auto 100px;
+}
+.toursBanner h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 63px;
+  font-size: 60px;
+  letter-spacing: 6px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+.toursBanner h2 {
+  padding: 30px 0 0 30px;
+  font-size: 80px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+.toursBanner p {
+  text-align: right;
+  margin: 238px 180px 0 0;
+  font-size: 30px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  font-family: proximaCondensed;
+}
+
+.toursContainer {
+  height: 304px;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: -50px auto 100px;
+}
+
+.promo-image-box {
+  margin: 0 auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #FFFFFF;
+}
+.promo-image-box h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 47px auto 0;
+  font-size: 55px;
+  font-family: proximaCondensed;
+}
+.promo-image-box p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 30px;
+  font-family: proximaCondensed;
+}
+.promo-image-box .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 56px auto 0;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  height: 40px;
+  width: 65%;
+  border-radius: 20px;
+}
+
+.textContainer {
+  min-height: 200px;
+  width: 60%;
+  margin: -25px auto 80px;
+}
+.textContainer h1 {
+  font-size: 60px;
+  letter-spacing: 6px;
+  font-family: proximaCondensed;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+
+.buttonContainer {
+  margin: 0 auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #FFFFFF;
+}
+.buttonContainer .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 56px auto 112px;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  height: 40px;
+  width: 12%;
+  border-radius: 20px;
+}
+
+@font-face {
+  font-family: "proximaCondensed";
+  src: url("../css/fonts/ProximaNovaExtraCondensed.ttf");
+}
+@font-face {
+  font-family: "proximaRegular";
+  src: url("../css/fonts/Proxima_Nova_Reg.ttf");
+}
+@font-face {
+  font-family: "proximaThin";
+  src: url("../css/fonts/Proxima-Nova-Thin.otf");
+}
+@font-face {
+  font-family: "proximaEx";
+  src: url("../css/fonts/Proxima-Nova-ExCn-Reg.otf");
+}
+.special .specialContent {
+  padding-top: 75px;
+  padding-bottom: 101px;
+  margin-left: -50px;
+}
+.special .specialContent h1 {
+  font-size: 60px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.special .specialContent p {
+  font-size: 16px;
+}
+.special .specialClientHeader h1 {
+  font-size: 40px;
+  border-bottom: 2px solid black;
+  display: inline-block;
+}
+.special .specialContent {
+  max-width: 980px;
+  margin: 0 auto 0 auto;
+  min-height: 200px;
+}
+.special .specialContent .specialClientsQuote {
+  min-height: 150px;
+  width: 750px;
+  margin-bottom: 60px;
+  display: flex;
+  justify-content: space-between;
+}
+.special .specialContent .specialClientsQuote .textHeader {
+  display: flex;
+  align-items: center;
+}
+.special .specialContent .specialClientsQuote .textHeader h1 {
+  font-size: 30px;
+}
+.special .specialContent .specialClientsQuote .textHeader .splashText {
+  margin-left: 100px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.special .specialContent .specialClientsQuote .specialImageBox {
+  width: 600px;
+  height: 304px;
+  background-color: lightgray;
+  margin-right: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.special .specialContent .specialClientsQuote .specialImageBox .specialClientInfo {
+  width: 385px;
+  height: 100%;
+  position: relative;
+}
+.special .specialContent .specialClientsQuote .specialImageBox .specialClientInfo .specialClientText {
+  margin-bottom: 50px;
+}
+.special .specialContent .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 126px 10px 0;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-size: 17px;
+  height: 45px;
+  width: 30%;
+  border-radius: 20px;
+}
+
+.header {
+  height: 65px;
+  width: 15%;
+  margin: 60px auto 0 0;
+  align-items: center;
+  text-align: left;
+  border-bottom: 2px solid black;
+  display: inline-block;
+  font-family: proximaCondensed;
+}
+.header h1 {
+  margin-top: 10px;
+  font-size: 40px;
+  letter-spacing: 5px;
+}
+
+.pageContent {
+  height: 1150px;
+  width: 980px;
+  margin: 0 auto;
+}
+.pageContent .blogContent {
+  height: 376px;
+  width: 100%;
+  display: flex;
+  margin: 39px auto 105px auto;
+}
+.pageContent .blogContent .dateBox {
+  height: 100%;
+  width: 10%;
+}
+.pageContent .blogContent .dateBox .date {
+  height: 75px;
+  width: 80%;
+  text-align: center;
+  background-color: #79ADDC;
+  color: #FFFFFF;
+}
+.pageContent .blogContent .dateBox .date h3 {
+  padding-top: 10px;
+  margin: 0 auto;
+  font-size: 30px;
+  font-family: "Gill Sans MT";
+  font-style: bold;
+}
+.pageContent .blogContent .dateBox .date p {
+  font-family: "Gill Sans MT";
+  margin: 0 auto;
+  font-size: 15px;
+}
+.pageContent .blogContent .blogContentBox {
+  height: 100%;
+  width: 90%;
+}
+.pageContent .blogContent .blogContentBox .blogImageBox {
+  width: 100%;
+  height: 68%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.pageContent .blogContent .blogContentBox .blogText {
+  height: 32%;
+  width: 100%;
+}
+.pageContent .blogContent .blogContentBox .blogText .blogTextBox {
+  height: 100%;
+  width: 41%;
+  padding-top: 20px;
+}
+.pageContent .blogContent .blogContentBox .blogText .blogTextBox h3 {
+  font-size: 15px;
+  font-family: "gill Sans MT";
+}
+.pageContent .blogContent .blogContentBox .blogText .blogTextBox p {
+  font-size: 13px;
+  font-family: "gill Sans MT";
+  color: #79ADDC;
+}
+
+.contactContent {
+  height: 925px;
+  width: 980px;
+  margin: 0 auto 0 auto;
+}
+.contactContent .header {
+  height: 65px;
+  width: 23%;
+  margin: 60px auto 0 0;
+  align-items: center;
+  text-align: left;
+  border-bottom: 2px solid black;
+  display: inline-block;
+  font-family: proximaCondensed;
+}
+.contactContent .header h1 {
+  margin-top: 10px;
+  font-size: 40px;
+  letter-spacing: 5px;
+  font-family: proximaCondensed;
+}
+.contactContent .contactBox {
+  height: 637px;
+  width: 100%;
+  display: flex;
+  margin-top: 60px;
+}
+.contactContent .contactBox .mapBox {
+  height: 442px;
+  width: 43%;
+  margin-right: 7%;
+}
+.contactContent .contactBox .mapBox .mapText {
+  height: 161px;
+  width: 100%;
+  margin-top: 476px;
+  font-family: "gill sans mt";
+  font-size: 18px;
+  line-height: 8px;
+  font-family: "gill sans mt";
+}
+.contactContent .contactBox .inputBox {
+  height: 442px;
+  width: 50%;
+}
+.contactContent .contactBox .inputBox .inputTextBox {
+  height: 60px;
+  width: 100%;
+  margin-bottom: 21px;
+  background-color: #F5F5F5;
+}
+.contactContent .contactBox .inputBox .inputTextBox input {
+  padding-left: 20px;
+  height: 100%;
+  width: 100%;
+  background-color: #F5F5F5;
+  font-size: 16px;
+  font-family: "gill sans mt";
+  border: none;
+}
+.contactContent .contactBox .inputBox .bigTextBox {
+  height: 199px;
+  width: 100%;
+  background-color: #F5F5F5;
+}
+.contactContent .contactBox .inputBox .bigTextBox input {
+  padding-left: 20px;
+  padding-bottom: 135px;
+  height: 100%;
+  width: 100%;
+  font-size: 16px;
+  background-color: #F5F5F5;
+  font-family: "gill sans mt";
+  border: none;
+}
+.contactContent .contactBox .inputBox .btn {
+  height: 60px;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  color: white;
+  background-color: #79ADDC;
+  text-decoration: none;
+  font-family: "gill sans mt";
+}

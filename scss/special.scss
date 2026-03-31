@@ -1,0 +1,101 @@
+.special {
+    
+    .specialContent {
+        padding-top: 75px;
+        padding-bottom: 101px;
+        margin-left: -50px;
+        h1 {
+            font-size: 60px;
+            border-bottom: 2px solid black;
+            display: inline-block;
+
+        }
+
+        p {
+            font-size: 16px;
+        }
+    }
+
+    .specialClientHeader {
+        h1 {
+            font-size: 40px;
+            border-bottom: 2px solid black;
+            display: inline-block;
+        }
+    }
+
+    .specialContent {
+
+        max-width: 980px;
+        margin: 0 auto 0 auto;
+        //background-color: bisque;
+        min-height: 200px;
+
+        .specialClientsQuote {
+        min-height: 150px;
+        width: 750px;
+        margin-bottom: 60px;
+        //background-color: $footer-background-color;
+        display: flex;
+        justify-content: space-between;
+
+        &:last-child {
+        }
+
+        
+        .textHeader {
+            display: flex;
+            align-items: center;  
+            h1 {
+        font-size: 30px;}
+
+        .splashText {
+            margin-left: 100px;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        }
+
+
+        .specialImageBox {
+                width: 600px;
+                height: $promo-tour-image-height;
+                background-color: lightgray;
+                margin-right: 20px;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+
+        .specialClientInfo {
+            width: 385px;
+            //background-color: lighten($footer-background-color, 20%);
+            height: 100%;
+            position: relative;
+
+            .specialClientText {   
+                
+                margin-bottom: 50px;
+                
+            }
+
+
+        }
+    }
+        }
+            .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 126px 10px 0;
+    color: white;
+    background-color: $button-background-color;
+    text-decoration: none;
+    font-size: 17px;
+    height: 45px;
+    width:30%;
+    border-radius: 20px;
+    }
+    }
+
+    }
+

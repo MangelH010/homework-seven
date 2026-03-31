@@ -1,0 +1,109 @@
+.contactContent {
+    height: $contactContentHeight;
+    width: $contactContentWidth;
+    margin: 0 auto 0 auto;
+    //background-color: red;
+
+    .header {
+    height: 65px;
+    width: 23%;
+    margin: 60px auto 0 0;
+    align-items: center;
+    text-align: left;
+    //background-color: blue;
+    border-bottom: 2px solid black;
+    display: inline-block;
+    font-family: proximaCondensed;
+
+        h1 {
+        margin-top: 10px;
+        font-size: 40px;
+        letter-spacing: 5px;
+        font-family: proximaCondensed;
+        }
+    }
+
+    .contactBox {
+        height: 637px;
+        width: 100%;
+        display: flex;
+        margin-top: 60px;
+        //background-color: green;
+
+        .mapBox {
+            height: 442px;
+            width: 43%;
+            margin-right: 7%;
+            //background-color: purple;
+
+            .mapText {
+                height: 161px;
+                width: 100%;
+                margin-top: 476px;
+                font-family: "gill sans mt";
+                font-size: 18px;
+                line-height:8px;
+                font-family: "gill sans mt";
+                //background-color: #F5F5F5;
+            }
+        }
+
+        .inputBox {
+            height: 442px;
+            width: 50%;
+            //background-color: orange;
+
+            .inputTextBox {
+                height: 60px;
+                width: 100%;
+                margin-bottom: 21px;
+                background-color: #F5F5F5;
+
+                input {
+                    padding-left: 20px;
+                    height: 100%;
+                    width: 100%;
+                    background-color: #F5F5F5;
+                    font-size: 16px;
+                    font-family: "gill sans mt";
+                    border: none;
+                }
+
+            }
+
+            .bigTextBox {
+                height: 199px;
+                width: 100%;
+                background-color: #F5F5F5;
+
+                input {
+                    padding-left: 20px;
+                    padding-bottom: 135px;
+                    height: 100%;
+                    width: 100%;
+                    font-size: 16px;
+                    background-color: #F5F5F5;
+                    font-family: "gill sans mt";
+                    border: none;
+                }
+
+            }
+
+            .btn {
+                height: 60px;
+                width: 30%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-top: 20px;
+                color: white;
+                background-color:$button-background-color;
+                text-decoration: none;
+                font-family: "gill sans mt";
+            }
+
+        }
+
+    }
+
+}
